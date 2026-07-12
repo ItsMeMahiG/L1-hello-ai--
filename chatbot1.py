@@ -10,4 +10,16 @@ elif mood=="bad":
 else:
     print("i see.Sometimes its hard to put feelings into words.")
 
+print("what is your fav food?")
+food=input().lower()
+print(f"{food} sounds very tasty!!")
+
+print("what is your spice tolerance? (high/medium/low)")
+taste=input().lower()
+if taste=="high":
+    print("i think u should try Nigerian, Thai, and Indian food!!")
+elif taste=="low":
+    print ("u should try japanese and nordic food!!")
+else:
+    print("i see you can try many different foods and find out if u like spicy food or not!!")
 print(f"it was nice chatting with you {name} !!")
